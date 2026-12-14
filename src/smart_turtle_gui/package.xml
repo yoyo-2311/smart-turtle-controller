@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>smart_turtle_gui</name>
+  <version>0.0.0</version>
+  <description>PyQt5 desktop GUI for the Smart Turtle Controller.</description>
+  <maintainer email="student@example.com">student</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+  <depend>rclpy</depend>
+  <depend>rcl_interfaces</depend>
+  <depend>std_srvs</depend>
+  <exec_depend>python3-pyqt5</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
